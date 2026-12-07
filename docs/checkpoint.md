@@ -27,3 +27,21 @@
 다운로드 모드 PID 6601, usbser.inf 적용 상태, Code 10 / 0xC000000E. 삼성 및 ADB 드라이버는 PC에 백업됨. 전송 중이 아닌 상태에서 완전 전원 재시작 후 일반 부팅 및 ADB 확인, 다운로드 재진입 테스트. 필요 시 원래 드라이버 복원 및 다른 PC/구형 Windows 환경에서 검증. 호환성 확인 전 플래싱 금지.
 
 순정 펌웨어 정확한 모델/빌드 확인, 복구 통신 확보, root 및 NAND 백업, 부팅 이미지 분석 이후에만 시스템 개조. 최종 WSL 삭제 전 Windows 공유 폴더 외의 작업물도 백업.
+
+
+## 2026-12-08 최신 재개 지점
+
+이전 USB 복구 체크포인트는 여전히 유효하다. 현재 오프라인 펌웨어 개발은 DHCP Hook Ramdisk 통합까지 진행됐다. [상세 실험 및 다음 작업](development-2026-12-08.md).
+
+- [x] UF18 boot/recovery 분해 및 BMO Ramdisk 초안
+- [x] uClibc-ng ARMv6 기본 런타임 실기기 검증
+- [x] RSA 서명 정상/변조/누락 실기기 검증
+- [x] TLS 1.3 GitHub API 시험 (Android Wi-Fi, IP 직접 전달, 시험용 난수)
+- [x] 네이티브 DNS 생성 실기기 검증 및 DHCP Hook 모의 시험
+- [x] DHCP Hook 설치 및 init.rc 등록 (disabled/oneshot)
+- [ ] Wi-Fi 인증 완료 감지 및 DHCP 자동 시작/중지/재연결
+- [ ] 실제 DHCP Hook, 독립 DNS, 안전한 난수 및 시간 초기화
+- [ ] HTTPS 최종 통합, OTA 다운로드/설치/롤백
+- [ ] 원본 재조립 검증, 복구 경로와 전체 백업, 독립 부팅
+
+다음 작업은 Wi-Fi 인증 완료 감지 및 DHCP 시작/중지 연동. 실제 플래싱은 복구 경로 검증 전 금지.

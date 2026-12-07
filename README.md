@@ -8,14 +8,18 @@
 
 *480 × 320 가로 화면 설계 예시. 수치는 가상 데이터이며 최종 디자인은 변경될 수 있다.*
 
-## 개발 현황 — 2026-12-08
+## 개발 현황 — 2026-12-08 (DHCP 통합 체크포인트)
 
-- ARMv6 네이티브 실행, framebuffer 읽기·쓰기, RGB 출력, USB 수치 갱신 검증 완료.
-- 가로 화면 및 터치 스크롤 검증 완료. Recovery 환경에서 Android Framework 없이 실행 확인.
-- SHW-M240S UF18 복구용 펌웨어 확보. 현재 기기는 TG18이며 버전 차이와 공식 배포본 진위, 실제 복원 가능성은 추가 검증 필요.
-- 순정 펌웨어의 boot.img, recovery.img를 기반으로 전용 부팅 환경을 설계한다. 아직 NAND 수정이나 전용 펌웨어 설치는 수행하지 않았다.
-- 다운로드 모드 USB Code 10 문제 미해결. Root 및 전체 NAND 백업도 미완료.
-- 실제 AI 데이터 연동 및 독립 Wi-Fi 구동은 미구현.
+- ARMv6 framebuffer, 터치 스크롤, Recovery 환경 실행 확인.
+- UF18 boot/recovery 분해 및 BMO Ramdisk 초안 제작. 현재 실기기는 TG18, 커널/모듈 호환성 및 실제 복구는 미검증.
+- GCC 13.2.0 / uClibc-ng 1.0.43 / Linux headers 2.6.32.71 전용 컴파일러 구축 및 실기기 기본 런타임 성공.
+- Mbed TLS 3.6.8 정적 빌드, RSA-2048/SHA-256 OTA 서명 검증 및 변조 차단 실기기 성공.
+- Android Wi-Fi 및 IP 직접 전달 환경에서 TLS 1.3 / GitHub API HTTP 200 성공. 안전한 초기 난수 및 독립 DNS는 미해결.
+- 네이티브 DNS 파일 생성 실기기 성공, DHCP Hook 모의 테스트 성공, Ramdisk 및 init.rc 등록 완료. 자동 시작 및 실제 DHCP 연동은 미검증.
+- 개발 Ramdisk 디스크 사용량 7.6 MiB, BMO 하위 320 KiB. 부팅 이미지 재조립 및 실제 설치 미수행.
+- 다운로드 모드 USB Code 10, root 및 전체 NAND 백업, 실제 AI 데이터 연결과 독립 Wi-Fi는 미해결.
+
+**상세 기록:** [2026-12-08 펌웨어·런타임·OTA·HTTPS·DHCP 실험](docs/development-2026-12-08.md)
 
 ### 기존 실험 자료
 
@@ -142,7 +146,13 @@ BMO/
 - [x] 가로 화면 및 터치 스크롤 프로토타입
 - [x] Recovery 환경에서 Framework 없는 실행
 - [x] SHW-M240S용 UF18 복구 이미지 확보
-- [ ] UF18 boot/recovery 구조 분석 및 TG18 호환성 확인
+- [x] UF18 boot/recovery 구조 분석 및 Ramdisk 추출
+- [ ] TG18/UF18 호환성 확인
+- [x] uClibc-ng ARMv6 런타임 실기기 검증
+- [x] Mbed TLS 및 RSA 서명 검증 실기기 시험
+- [x] TLS 1.3 GitHub API 실기기 시험 (Android Wi-Fi / IP 직접 전달)
+- [x] 네이티브 DNS 생성 및 DHCP Hook 모의 시험 / Ramdisk 통합
+- [ ] DHCP 실제 이벤트, 인증 완료 감지, 독립 DNS 및 안전한 난수/시간 초기화
 - [ ] BMO Init, 서비스 관리자, 최소 Linux 환경 제작
 - [ ] Wi-Fi 독립 구동 및 네트워크 인증
 - [ ] UI, 시스템 설정 및 전원 관리 구현
