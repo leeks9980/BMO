@@ -1,0 +1,228 @@
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /system/lib/modules
+-rw-r--r-- root     root       117012 2011-07-18 11:26 librasdioif.ko
+-rw-r--r-- root     root      2050348 2011-07-18 11:26 libra.ko
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /lib/modules
+-rw-r--r-- root     root        99528 1970-01-01 00:00 sec_param.ko
+-rw-r--r-- root     root      1295756 1970-01-01 00:00 rfs_glue.ko
+-rw-r--r-- root     root      2855856 1970-01-01 00:00 rfs_fat.ko
+-rw-r--r-- root     root       974716 1970-01-01 00:00 fsr_stl.ko
+-rw-r--r-- root     root      1258212 1970-01-01 00:00 fsr.ko
+-rw-r--r-- root     root       280940 1970-01-01 00:00 dhd.ko
+-rw-r--r-- root     root        80656 1970-01-01 00:00 bthid.ko
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /system/etc/wifi
+-rw-r--r-- root     root          227 2011-07-18 11:26 default_ap.conf
+-rw-r--r-- root     root       242468 2011-07-18 11:26 bcm4329_aps.bin
+-rw-r--r-- root     root        32963 2011-07-18 11:26 wpa_supplicant.conf
+-rw-r--r-- root     root       250727 2011-07-18 11:26 bcm4329_sta.bin
+-rw-r--r-- root     root         1399 2011-07-18 11:26 nvram_mfg.txt
+-rw-r--r-- root     root         1408 2011-07-18 11:26 nvram_net.txt
+-rw-r--r-- root     root       241746 2011-07-18 11:26 bcm4329_mfg.bin
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /system/etc/firmware
+-rw-r--r-- root     root         1156 2011-07-18 11:26 yamato_pfp.fw
+drwxr-xr-x root     root              2011-07-18 11:26 wlan
+-rw-r--r-- root     root         9220 2011-07-18 11:26 yamato_pm4.fw
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> $config = "C:\Users\<USER>\galaxy_ace_project\kernel_config.txt"
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools>
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> Select-String -Path $config -Pattern '^CONFIG_.*(FSR|RFS|INITRD|INITRAMFS|MODULES|MSM|WLAN|BCM|WIFI|USB|FB|EXT2|EXT3|EXT4|TMPFS|DEVTMPFS|NETFILTER|AEABI|VFP).*='
+
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:84:CONFIG_BLK_DEV_INITRD=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:85:CONFIG_INITRAMFS_SOURCE=""
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:145:CONFIG_MODULES=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:237:CONFIG_ARCH_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:257:CONFIG_ARCH_MSM7X27=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:261:CONFIG_MSM_SOC_REV_NONE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:263:CONFIG_ARCH_MSM_ARM11=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:264:CONFIG_MSM_VIC=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:266:CONFIG_MSM_REMOTE_SPINLOCK_SWP=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:288:CONFIG_MACH_MSM7X27_SURF=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:290:CONFIG_MSM_ARM9_USES_UART3=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:293:CONFIG_MSM_AMSS_VERSION=6225
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:296:CONFIG_MSM_AMSS_VERSION_6225=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:297:CONFIG_MSM_DEBUG_UART_NONE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:302:CONFIG_MSM7X00A_USE_DG_TIMER=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:303:CONFIG_MSM7X00A_SLEEP_MODE_POWER_COLLAPSE_SUSPEND=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:308:CONFIG_MSM7X00A_SLEEP_MODE=0
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:310:CONFIG_MSM7X00A_IDLE_SLEEP_MODE_POWER_COLLAPSE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:314:CONFIG_MSM7X00A_IDLE_SLEEP_MODE=1
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:315:CONFIG_MSM7X00A_IDLE_SLEEP_MIN_TIME=20000000
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:316:CONFIG_MSM7X00A_IDLE_SPIN_TIME=80000
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:317:CONFIG_MSM_IDLE_STATS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:318:CONFIG_MSM_IDLE_STATS_FIRST_BUCKET=62500
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:319:CONFIG_MSM_IDLE_STATS_BUCKET_SHIFT=2
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:320:CONFIG_MSM_IDLE_STATS_BUCKET_COUNT=10
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:321:CONFIG_MSM_SUSPEND_STATS_FIRST_BUCKET=1000000000
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:327:CONFIG_MSM_PROC_COMM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:328:CONFIG_MSM_SMD=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:330:CONFIG_MSM_SMD_PKG4=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:331:CONFIG_MSM_SMD_DEBUG=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:332:CONFIG_MSM_N_WAY_SMD=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:333:CONFIG_MSM_N_WAY_SMSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:334:CONFIG_MSM_RESET_MODEM=m
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:335:CONFIG_MSM_SMD_LOGGING=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:336:CONFIG_MSM_SMD_NMEA=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:337:CONFIG_MSM_SMD_TTY=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:338:CONFIG_MSM_SMD_QMI=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:339:CONFIG_MSM_SMD_PKT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:340:CONFIG_MSM_ONCRPCROUTER=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:341:CONFIG_MSM_ONCRPCROUTER_DEBUG=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:343:CONFIG_MSM_RPCSERVER_TIME_REMOTE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:344:CONFIG_MSM_RPCSERVER_WATCHDOG=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:346:CONFIG_MSM_RPC_PING=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:347:CONFIG_MSM_RPC_PROC_COMM_TEST=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:348:CONFIG_MSM_RPC_OEM_RAPI=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:354:CONFIG_MSM_ADSP=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:358:CONFIG_MSM_ADSP_REPORT_EVENTS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:360:CONFIG_MSM_DMA_TEST=m
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:366:CONFIG_MSM_SLEEP_TIME_OVERRIDE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:368:CONFIG_MSM_PM_TIMEOUT_HALT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:371:CONFIG_MSM_IDLE_WAIT_ON_MODEM=0
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:374:CONFIG_MSM_GPIOMUX=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:440:CONFIG_AEABI=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:470:CONFIG_CMDLINE="init=/sbin/init root=/dev/ram rw initr
+d=0x11000000,16M console=ttyDCC0 mem=88M"
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:494:CONFIG_CPU_FREQ_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:505:CONFIG_VFP=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:601:CONFIG_NETFILTER=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:603:CONFIG_NETFILTER_ADVANCED=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:608:CONFIG_NETFILTER_NETLINK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:609:CONFIG_NETFILTER_NETLINK_QUEUE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:610:CONFIG_NETFILTER_NETLINK_LOG=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:629:CONFIG_NETFILTER_XTABLES=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:634:CONFIG_NETFILTER_XT_MARK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:635:CONFIG_NETFILTER_XT_CONNMARK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:640:CONFIG_NETFILTER_XT_TARGET_CLASSIFY=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:641:CONFIG_NETFILTER_XT_TARGET_CONNMARK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:643:CONFIG_NETFILTER_XT_TARGET_DSCP=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:645:CONFIG_NETFILTER_XT_TARGET_MARK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:646:CONFIG_NETFILTER_XT_TARGET_NFLOG=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:647:CONFIG_NETFILTER_XT_TARGET_NFQUEUE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:648:CONFIG_NETFILTER_XT_TARGET_NOTRACK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:649:CONFIG_NETFILTER_XT_TARGET_RATEEST=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:651:CONFIG_NETFILTER_XT_TARGET_TRACE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:652:CONFIG_NETFILTER_XT_TARGET_TCPMSS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:659:CONFIG_NETFILTER_XT_MATCH_COMMENT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:660:CONFIG_NETFILTER_XT_MATCH_CONNBYTES=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:661:CONFIG_NETFILTER_XT_MATCH_CONNLIMIT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:662:CONFIG_NETFILTER_XT_MATCH_CONNMARK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:663:CONFIG_NETFILTER_XT_MATCH_CONNTRACK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:666:CONFIG_NETFILTER_XT_MATCH_ESP=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:667:CONFIG_NETFILTER_XT_MATCH_HASHLIMIT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:668:CONFIG_NETFILTER_XT_MATCH_HELPER=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:669:CONFIG_NETFILTER_XT_MATCH_HL=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:671:CONFIG_NETFILTER_XT_MATCH_LENGTH=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:672:CONFIG_NETFILTER_XT_MATCH_LIMIT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:673:CONFIG_NETFILTER_XT_MATCH_MAC=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:674:CONFIG_NETFILTER_XT_MATCH_MARK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:675:CONFIG_NETFILTER_XT_MATCH_MULTIPORT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:677:CONFIG_NETFILTER_XT_MATCH_OWNER=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:678:CONFIG_NETFILTER_XT_MATCH_POLICY=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:679:CONFIG_NETFILTER_XT_MATCH_PKTTYPE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:680:CONFIG_NETFILTER_XT_MATCH_QUOTA=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:681:CONFIG_NETFILTER_XT_MATCH_RATEEST=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:682:CONFIG_NETFILTER_XT_MATCH_REALM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:684:CONFIG_NETFILTER_XT_MATCH_SCTP=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:685:CONFIG_NETFILTER_XT_MATCH_STATE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:686:CONFIG_NETFILTER_XT_MATCH_STATISTIC=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:687:CONFIG_NETFILTER_XT_MATCH_STRING=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:688:CONFIG_NETFILTER_XT_MATCH_TCPMSS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:689:CONFIG_NETFILTER_XT_MATCH_TIME=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:690:CONFIG_NETFILTER_XT_MATCH_U32=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:821:CONFIG_BT_MSM_SLEEP=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:825:CONFIG_MSM_BT_POWER=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:875:CONFIG_RFS_FSR=m
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:876:CONFIG_RFS_FSR_STL=m
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:877:CONFIG_RFS_STL_DELETE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:880:CONFIG_FSR_FLASH_PHYS_ADDR=0xA0A00000
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1023:CONFIG_WLAN=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1026:CONFIG_BROADCOM_WIFI=m
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1027:CONFIG_BROADCOM_WIFI_RESERVED_MEM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1028:CONFIG_WLAN_SAMSUNG_MEMSIZE_BCM=256
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1063:CONFIG_MSM_RMNET=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1168:CONFIG_SERIAL_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1169:CONFIG_SERIAL_MSM_CONSOLE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1170:CONFIG_SERIAL_MSM_CLOCK_CONTROL=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1173:CONFIG_SERIAL_MSM_HS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1187:CONFIG_DIAG_OVER_USB=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1219:CONFIG_I2C_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1302:CONFIG_BATTERY_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1454:CONFIG_MSM_CAMERA=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1480:CONFIG_MSM_CAMERA_FLASH=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1499:CONFIG_MSM_KGSL=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1505:CONFIG_MSM_KGSL_DRM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1506:CONFIG_MSM_KGSL_MMU=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1507:CONFIG_MSM_KGSL_MMU_PAGE_FAULT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1511:CONFIG_FB=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1515:CONFIG_FB_CFB_FILLRECT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1516:CONFIG_FB_CFB_COPYAREA=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1517:CONFIG_FB_CFB_IMAGEBLIT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1537:CONFIG_FB_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1539:CONFIG_FB_MSM_LOGO=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1540:CONFIG_FB_MSM_SEC_BOOTLOGO=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1541:CONFIG_FB_MSM_LCDC_HW=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1543:CONFIG_FB_MSM_MDP30=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1549:CONFIG_FB_MSM_LCDC=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1558:CONFIG_FB_MSM_LCDC_PANEL=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1562:CONFIG_FB_MSM_LCDC_S6D16A0X_HVGA=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1583:CONFIG_FB_MSM_LCDC_S6D16A0X_HVGA_PANEL=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1614:CONFIG_FB_MSM_DEFAULT_DEPTH_RGBA8888=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1662:CONFIG_SND_USB=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1671:CONFIG_SND_MSM_SOC=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1672:CONFIG_SND_MSM_DAI_SOC=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1673:CONFIG_SND_MSM_SOC_MSM7K=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1685:CONFIG_USB_HID=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1732:CONFIG_USB_SUPPORT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1733:CONFIG_USB_ARCH_HAS_HCD=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1735:CONFIG_USB_ARCH_HAS_EHCI=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1736:CONFIG_USB=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1738:CONFIG_USB_ANNOUNCE_NEW_DEVICES=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1744:CONFIG_USB_DEVICE_CLASS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1756:CONFIG_USB_EHCI_HCD=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1757:CONFIG_USB_EHCI_EHSET=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1758:CONFIG_USB_EHCI_ROOT_HUB_TT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1761:CONFIG_USB_EHCI_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1775:CONFIG_USB_ACM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1822:CONFIG_USB_EHSET_TEST_FIXTURE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1824:CONFIG_USB_GADGET=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1828:CONFIG_USB_GADGET_VBUS_DRAW=2
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1829:CONFIG_USB_GADGET_SELECTED=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1848:CONFIG_USB_GADGET_MSM_72K=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1849:CONFIG_USB_MSM_72K=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1851:CONFIG_USB_GADGET_DUALSPEED=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1862:CONFIG_USB_ANDROID=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1863:CONFIG_USB_ANDROID_ACM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1864:CONFIG_USB_ANDROID_ADB=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1865:CONFIG_USB_ANDROID_DIAG=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1866:CONFIG_USB_ANDROID_MASS_STORAGE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1867:CONFIG_USB_CSW_HACK=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1870:CONFIG_USB_ANDROID_RNDIS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1871:CONFIG_USB_ANDROID_RNDIS_WCEIS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1872:CONFIG_USB_ANDROID_RMNET=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1875:CONFIG_USB_F_SERIAL=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1877:CONFIG_USB_SAMSUNG_DRIVER=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1878:CONFIG_USB_ANDROID_ACCESSORY=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1889:CONFIG_USB_OTG_UTILS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1892:CONFIG_USB_MSM_OTG_72K=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1917:CONFIG_MMC_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1918:CONFIG_MMC_MSM_SDIO_SUPPORT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1919:CONFIG_MMC_MSM_CARD_HW_DETECTION=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1920:CONFIG_MMC_MSM_SDC1_SUPPORT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1922:CONFIG_MMC_MSM_SDC1_DUMMY52_REQUIRED=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1923:CONFIG_MMC_MSM_SDC2_SUPPORT=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1925:CONFIG_MMC_MSM_SDC2_DUMMY52_REQUIRED=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:1942:CONFIG_LEDS_MSM_PMIC=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2008:CONFIG_RTC_DRV_MSM=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2068:CONFIG_MSM_PARAM=m
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2073:CONFIG_EXT2_FS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2074:CONFIG_EXT2_FS_XATTR=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2127:CONFIG_TMPFS=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2136:CONFIG_RFS_FS=m
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2137:CONFIG_RFS_DEFAULT_IOCHARSET="utf8"
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2138:CONFIG_RFS_FS_PERMISSION=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2140:CONFIG_RFS_FS_SYNC_ON_CLOSE=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2141:CONFIG_RFS_FS_ERASE_SECTOR=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2142:CONFIG_RFS_FS_SPECIAL=y
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2152:CONFIG_RFS_FS_CORE_FAT=m
+C:\Users\<USER>\galaxy_ace_project\kernel_config.txt:2153:CONFIG_RFS_FS_FAT_VFAT=y
+
+
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe reboot download

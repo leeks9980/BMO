@@ -1,0 +1,321 @@
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/cpuinfo
+Processor       : ARMv6-compatible processor rev 5 (v6l)
+BogoMIPS        : 245.11
+Features        : swp half thumb fastmult vfp edsp java
+CPU implementer : 0x41
+CPU architecture: 6TEJ
+CPU variant     : 0x1
+CPU part        : 0xb36
+CPU revision    : 5
+
+Hardware        : SHW-M240S Board
+Revision        : 0005
+Serial          : 3431844326bc00ec
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/version
+Linux version 2.6.35.7-perf (m240s@byunssi) (gcc version 4.4.3 (GCC) ) #1 PREEMPT Mon Jul 18 11:16:37 KST 2011
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/meminfo
+MemTotal:         282884 kB
+MemFree:           78608 kB
+Buffers:             392 kB
+Cached:            54248 kB
+SwapCached:            0 kB
+Active:           135928 kB
+Inactive:          35828 kB
+Active(anon):     117200 kB
+Inactive(anon):      536 kB
+Active(file):      18728 kB
+Inactive(file):    35292 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:        117128 kB
+Mapped:            45932 kB
+Shmem:               620 kB
+Slab:               9504 kB
+SReclaimable:       2848 kB
+SUnreclaim:         6656 kB
+KernelStack:        3824 kB
+PageTables:        13532 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:      141440 kB
+Committed_AS:    2360852 kB
+VmallocTotal:     606208 kB
+VmallocUsed:       87216 kB
+VmallocChunk:     503812 kB
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/partitions
+major minor  #blocks  name
+
+ 137        0     513024 bml0/c
+ 137        1       1536 bml1
+ 137        2        512 bml2
+ 137        3        768 bml3
+ 137        4      25600 bml4
+ 137        5       9216 bml5
+ 137        6       5120 bml6
+ 137        7       2048 bml7
+ 137        8       8192 bml8
+ 137        9       8192 bml9
+ 137       10        768 bml10
+ 137       11       6144 bml11
+ 137       12     222464 bml12
+ 137       13     186624 bml13
+ 137       14      29696 bml14
+ 137       15       6144 bml15
+ 138       12     214784 stl12
+ 138       13     179968 stl13
+ 138       14      25856 stl14
+ 138       15       2304 stl15
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/mtd
+/proc/mtd: No such file or directory
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /dev/graphics
+crw-rw---- root     graphics  29,   0 2026-12-07 22:06 fb0
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/fb
+0 msmfb30_30001
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell id
+uid=2000(shell) gid=2000(shell) groups=1003(graphics),1004(input),1007(log),1009(mount),1011(adb),1015(sdcard_rw),3001(net_bt_admin),3002(net_bt),3003(inet)
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell mount
+rootfs / rootfs ro,relatime 0 0
+tmpfs /dev tmpfs rw,relatime,mode=755 0 0
+devpts /dev/pts devpts rw,relatime,mode=600 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+none /acct cgroup rw,relatime,cpuacct 0 0
+tmpfs /mnt/asec tmpfs rw,relatime,mode=755,gid=1000 0 0
+tmpfs /mnt/obb tmpfs rw,relatime,mode=755,gid=1000 0 0
+/dev/stl14 /cache rfs rw,nosuid,nodev,relatime,vfat,llw,check=no,gid/uid/rwx,iocharset=utf8 0 0
+/dev/stl13 /data rfs rw,nosuid,nodev,relatime,vfat,llw,check=no,gid/uid/rwx,iocharset=utf8 0 0
+/dev/stl12 /system rfs ro,relatime,vfat,log_off,check=no,gid/uid/rwx,iocharset=utf8 0 0
+/dev/stl15 /secure rfs rw,nosuid,nodev,relatime,vfat,llw,check=no,gid/uid/rwx,iocharset=utf8 0 0
+none /dev/cpuctl cgroup rw,relatime,cpu 0 0
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell getprop
+[ro.secure]: [1]
+[ro.allow.mock.location]: [0]
+[ro.debuggable]: [0]
+[persist.service.adb.enable]: [1]
+[ro.factorytest]: [0]
+[ro.serialno]: []
+[ro.bootmode]: [unknown]
+[ro.baseband]: [unknown]
+[ro.carrier]: [unknown]
+[ro.bootloader]: [unknown]
+[ro.hardware]: [shw-m240s]
+[ro.revision]: [5]
+[ro.emmc]: [0]
+[ro.build.id]: [GINGERBREAD]
+[ro.build.display.id]: [GINGERBREAD.TG18]
+[ro.build.version.incremental]: [TG18]
+[ro.build.version.sdk]: [10]
+[ro.build.version.codename]: [REL]
+[ro.build.version.release]: [2.3.4]
+[ro.build.date]: [Mon Jul 18 11:14:21 KST 2011]
+[ro.build.date.utc]: [1310955261]
+[ro.build.type]: [user]
+[ro.build.user]: [m240s]
+[ro.build.host]: [byunssi]
+[ro.build.tags]: [release-keys]
+[ro.product.model]: [SHW-M240S]
+[ro.product.brand]: [samsung]
+[ro.product.name]: [SHW-M240S]
+[ro.product.device]: [SHW-M240S]
+[ro.product.board]: [SHW-M240S]
+[ro.product.cpu.abi]: [armeabi]
+[ro.product.manufacturer]: [samsung]
+[ro.product.locale.language]: [ko]
+[ro.product.locale.region]: [KR]
+[ro.wifi.channels]: []
+[ro.board.platform]: [msm7k]
+[ro.build.product]: [SHW-M240S]
+[ro.build.description]: [SHW-M240S-user 2.3.4 GINGERBREAD TG18 release-keys]
+[ro.build.fingerprint]: [samsung/SHW-M240S/SHW-M240S:2.3.4/GINGERBREAD/TG18:user/release-keys]
+[ro.build.PDA]: [M240S.TG18.1108]
+[ro.build.hidden_ver]: [M240S.TG18.1108]
+[ro.build.changelist]: [0000]
+[ro.build.buildtag]: []
+[ro.build.fota_ver]: [SSNP11GINGERTG18]
+[rild.libpath]: [/system/lib/libsec-ril.so]
+[rild.libargs]: [-d /dev/smd0]
+[persist.rild.nitz_plmn]: []
+[persist.rild.nitz_long_ons_0]: []
+[persist.rild.nitz_long_ons_1]: []
+[persist.rild.nitz_long_ons_2]: []
+[persist.rild.nitz_long_ons_3]: []
+[persist.rild.nitz_short_ons_0]: []
+[persist.rild.nitz_short_ons_1]: []
+[persist.rild.nitz_short_ons_2]: []
+[persist.rild.nitz_short_ons_3]: []
+[DEVICE_PROVISIONED]: [1]
+[debug.sf.hw]: [1]
+[debug.composition.type]: [mdp]
+[dalvik.vm.heapsize]: [64m]
+[ro.sf.lcd_density]: [160]
+[media.stagefright.enable-player]: [false]
+[ro.opengles.version]: [131072]
+[ro.media.enc.vid.m4v.fps]: [5,15]
+[ro.media.enc.vid.m4v.width]: [176,320]
+[ro.media.enc.vid.m4v.height]: [144,240]
+[ro.media.enc.vid.m4v.bps]: [90000,770000]
+[ro.media.enc.vid.h264.fps]: [5,15]
+[ro.media.enc.vid.h264.width]: [176,320]
+[ro.media.enc.vid.h264.height]: [144,240]
+[ro.media.enc.vid.h264.bps]: [90000,770000]
+[ro.media.enc.vid.h263.fps]: [5,15]
+[ro.media.enc.vid.h263.width]: [176,320]
+[ro.media.enc.vid.h263.height]: [144,240]
+[ro.media.enc.vid.h263.bps]: [90000,770000]
+[ro.media.enc.vid.height.min]: [144]
+[ro.media.enc.vid.height.max]: [240]
+[ro.media.enc.vid.width.min]: [176]
+[ro.media.enc.vid.width.max]: [320]
+[ro.media.enc.vid.bps.min]: [90000]
+[ro.media.enc.vid.bps.max]: [770000]
+[ro.media.enc.vid.fps.min]: [5]
+[ro.media.enc.vid.fps.max]: [15]
+[ro.url.legal]: [http://www.google.com/intl/%s/mobile/android/basic/phone-legal.html]
+[ro.url.legal.android_privacy]: [http://www.google.com/intl/%s/mobile/android/basic/privacy.html]
+[ro.com.google.locationfeatures]: [1]
+[ro.setupwizard.mode]: [DISABLED]
+[ro.com.google.clientidbase]: [android-samsung]
+[ro.com.google.gmsversion]: [2.3_r4]
+[keyguard.no_require_sim]: [true]
+[ro.config.ringtone]: [Minimal_tone.ogg]
+[ro.config.notification_sound]: [On_time.ogg]
+[ro.config.alarm_alert]: [01_Good_Morning.ogg]
+[ro.com.google.clientidbase.ms]: [android-skt-kr]
+[ro.com.google.clientidbase.am]: [android-skt-kr]
+[ro.com.google.clientidbase.gmm]: [android-samsung]
+[ro.com.google.clientidbase.yt]: [android-samsung]
+[ro.csc.sales_code]: [MSK]
+[net.bt.name]: [Android]
+[net.change]: [net.dnschange]
+[dalvik.vm.stack-trace-file]: [/data/anr/traces.txt]
+[persist.sys.timezone]: [Asia/Seoul]
+[persist.media.sktdrm.authtime]: [0]
+[audioflinger.bootsnd]: [1]
+[ro.FOREGROUND_APP_ADJ]: [0]
+[ro.VISIBLE_APP_ADJ]: [1]
+[ro.PERCEPTIBLE_APP_ADJ]: [2]
+[ro.HEAVY_WEIGHT_APP_ADJ]: [3]
+[ro.SECONDARY_SERVER_ADJ]: [4]
+[ro.BACKUP_APP_ADJ]: [5]
+[ro.HOME_APP_ADJ]: [6]
+[ro.HIDDEN_APP_MIN_ADJ]: [7]
+[ro.EMPTY_APP_ADJ]: [15]
+[ro.FOREGROUND_APP_MEM]: [2048]
+[ro.VISIBLE_APP_MEM]: [3072]
+[ro.PERCEPTIBLE_APP_MEM]: [4096]
+[ro.HEAVY_WEIGHT_APP_MEM]: [4096]
+[ro.SECONDARY_SERVER_MEM]: [6144]
+[ro.BACKUP_APP_MEM]: [6144]
+[ro.HOME_APP_MEM]: [6144]
+[ro.HIDDEN_APP_MEM]: [7168]
+[ro.EMPTY_APP_MEM]: [8192]
+[ro.bt.bdaddr_path]: [/data/misc/bluetoothd/bt_addr]
+[sys.settings_system_version]: [0]
+[sys.settings_secure_version]: [0]
+[service.brcm.bt.srv_active]: [0]
+[service.brcm.bt.hcid_active]: [0]
+[service.brcm.fm.activation]: [0]
+[ro.rfkilldisabled]: [0]
+[init.svc.servicemanager]: [running]
+[init.svc.playsound]: [running]
+[init.svc.vold]: [running]
+[init.svc.netd]: [running]
+[init.svc.debuggerd]: [running]
+[init.svc.ril-daemon]: [running]
+[init.svc.DR-daemon]: [running]
+[init.svc.gps-daemon]: [running]
+[init.svc.mobex-daemon]: [running]
+[init.svc.zygote]: [running]
+[init.svc.media]: [running]
+[init.svc.dbus]: [running]
+[init.svc.installd]: [running]
+[init.svc.dmb]: [running]
+[init.svc.keystore]: [running]
+[init.svc.memsicd]: [stopped]
+[net.tcp.buffersize.default]: [4096,87380,196608,4096,16384,110208]
+[net.tcp.buffersize.wifi]: [4095,87380,393216,4096,16384,110208]
+[net.tcp.buffersize.umts]: [4094,87380,196608,4096,16384,110208]
+[net.tcp.buffersize.edge]: [4093,26280,35040,4096,16384,35040]
+[net.tcp.buffersize.gprs]: [4092,8760,11680,4096,8760,11680]
+[wifi.interface]: [eth0]
+[init.svc.adbd]: [running]
+[ril.dataoff_nwk_op]: [false]
+[ril.rildReset]: [1]
+[ril.radiostate]: [3]
+[init.svc.samsungani]: [stopped]
+[service.brcm.bt.is_sta]: [1]
+[hw.keyboards.65536.devname]: [sec_key]
+[hw.keyboards.65537.devname]: [sec_touchscreen]
+[hw.keyboards.65538.devname]: [sec_jack]
+[net.hostname]: [android_570ef9f8ddf5aef8]
+[ril.lac]: [6802]
+[ril.cid]: [03528005]
+[ril.skt.network_regist]: [Status3;Idle0;CS0;PS0]
+[ril.skt.network_regist_status]: [CS3;PS3]
+[ril.skt.nop]: [NOP0]
+[EXTERNAL_STORAGE_STATE]: [unmounted]
+[dev.bootcomplete]: [1]
+[sys.binder_expand_vma]: [0]
+[gsm.version.ril-impl]: [Samsung RIL(IPC) v2.0]
+[gsm.booting.phone]: [true]
+[gsm.sim.operator.numeric]: []
+[gsm.sim.operator.alpha]: []
+[gsm.sim.operator.iso-country]: []
+[gsm.eons.name]: []
+[gsm.sim.state]: [ABSENT]
+[gsm.current.phone-type]: [1]
+[ril.sales_code]: [
+]
+[ril.prl_num]: [0]
+[ril.sw_ver]: [M240S.TG18.1128.ST]
+[ril.hw_ver]: [M24.03]
+[ril.rfcal_date]: [NONE]
+[ril.product_code]: [Not Active]
+[ril.model_id]: []
+[ril.IMEI]: [356332045490593]
+[ril.bt_macaddr]: [18E2C264D4EB]
+[ril.wifi_macaddr]: [18:E2:C2:64:D4:EC]
+[ril.serialnumber]: [0547059�~~]
+[ril.manufacturedate]: []
+[gsm.version.baseband]: [M240S.TG18.1128.ST]
+[ril.barcode]: []
+[ro.ril.ecclist]: [112,911,08,000,110,118,119,999]
+[ril.currentplmn]: [domestic]
+[ril.supportgprs]: [no]
+[ril.currentsystem]: [3G]
+[gsm.network.type]: [UMTS]
+[gsm.operator.alpha]: [KT]
+[gsm.operator.numeric]: [45008]
+[gsm.operator.iso-country]: [kr]
+[gsm.operator.isroaming]: [false]
+[gsm.operator.is3groaming]: [true]
+[sys.boot_completed]: [1]
+[gsm.wifiConnected.active]: [true]
+[dev.bootdone]: [1]
+[init.svc.qcom-post-boot]: [stopped]
+[ro.runtime.firstboot]: [1796648808275]
+[wlan.driver.status]: [ok]
+[wlan.firmware.name]: [firmware_path=/system/etc/wifi/bcm4329_sta.bin nvram_path=/system/etc/wifi/nvram_net.txt]
+[init.svc.wpa_supplicant]: [running]
+[dhcp.eth0.result]: [ok]
+[init.svc.dhcpcd]: [running]
+[dhcp.eth0.pid]: [426]
+[dhcp.eth0.reason]: [BOUND]
+[dhcp.eth0.dns1]: [10.68.230.212]
+[dhcp.eth0.dns2]: []
+[dhcp.eth0.dns3]: []
+[dhcp.eth0.dns4]: []
+[dhcp.eth0.ipaddress]: [10.68.230.224]
+[dhcp.eth0.gateway]: [10.68.230.212]
+[dhcp.eth0.mask]: [255.255.255.0]
+[dhcp.eth0.leasetime]: [3599]
+[dhcp.eth0.server]: [10.68.230.212]
+[net.dns1]: [10.68.230.212]
+[net.dnschange]: [1]
+[dpm.allowcamera]: [1]
+[gsm.defaultpdpcontext.active]: [false]

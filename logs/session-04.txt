@@ -1,0 +1,226 @@
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /proc/LinuStoreIII
+-rw-r--r-- root     root            0 2026-12-07 14:25 ril_prop
+-rw-r--r-- root     root            0 2026-12-07 14:25 keystr
+-rw-r--r-- root     root            0 2026-12-07 14:14 efs_info
+-r--r--r-- root     root            0 2026-12-07 14:25 stlinfo
+-rw-r--r-- root     root            0 2026-12-07 14:25 stl-iostat
+-rw-r--r-- root     root            0 2026-12-07 14:25 dbgmsg
+-rw-r--r-- root     root            0 2026-12-07 14:25 bml-iostat
+-r--r--r-- root     root            0 2026-12-07 14:25 bmlinfo
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /proc
+dr-xr-xr-x root     root              2026-12-07 14:25 rfs
+dr-xr-xr-x root     root              2026-12-07 14:14 LinuStoreIII
+-rw-rw-r-- root     root            0 2026-12-07 14:25 msm_pm_stats
+-r--r--r-- root     root            0 2026-12-07 14:25 multipdp
+-r--r--r-- root     root            0 2026-12-07 14:25 msm_v4l2
+-rwxrwxrwx root     root            0 2026-12-07 14:25 dump_enable
+-rwxrwxrwx root     root            0 2026-12-07 14:25 silent
+dr-xr-xr-x root     root              2026-12-07 14:25 bluetooth
+dr-xr-xr-x root     root              2026-12-07 14:25 uid_stat
+dr-xr-xr-x root     root              2026-12-07 14:25 dri
+--w------- root     root            0 2026-12-07 14:25 sysrq-trigger
+-r--r--r-- root     root            0 2026-12-07 14:25 partitions
+-r--r--r-- root     root            0 2026-12-07 14:25 diskstats
+-r--r--r-- root     root            0 2026-12-07 14:25 crypto
+-r-------- root     root            0 2026-12-07 14:25 kpageflags
+-r-------- root     root            0 2026-12-07 14:25 kpagecount
+-r-------- root     root            0 2026-12-07 14:25 kmsg
+-r--r--r-- root     root            0 2026-12-07 14:25 softirqs
+-r--r--r-- root     root            0 2026-12-07 14:25 version
+-r--r--r-- root     root            0 2026-12-07 14:25 uptime
+-r--r--r-- root     root            0 2026-12-07 14:25 stat
+-r--r--r-- root     root            0 2026-12-07 14:25 meminfo
+-r--r--r-- root     root            0 2026-12-07 14:25 loadavg
+-r--r--r-- root     root            0 2026-12-07 14:25 interrupts
+-r--r--r-- root     root            0 2026-12-07 14:25 devices
+-r--r--r-- root     root            0 2026-12-07 14:25 cpuinfo
+-r--r----- root     root            0 2026-12-07 14:25 cmdline
+-r--r--r-- root     root            0 2026-12-07 14:25 locks
+-r--r--r-- root     root            0 2026-12-07 14:25 filesystems
+-rw-r--r-- root     root            0 2026-12-07 14:25 slabinfo
+-r-------- root     root            0 2026-12-07 14:25 vmallocinfo
+-r--r--r-- root     root            0 2026-12-07 14:25 zoneinfo
+-r--r--r-- root     root            0 2026-12-07 14:25 vmstat
+-r--r--r-- root     root            0 2026-12-07 14:25 pagetypeinfo
+-r--r--r-- root     root            0 2026-12-07 14:25 buddyinfo
+-r--r--r-- root     root        14990 2026-12-07 14:25 config.gz
+-r--r--r-- root     root            0 2026-12-07 14:25 kallsyms
+-r--r--r-- root     root            0 2026-12-07 14:25 modules
+-rw-r--r-- root     root            0 2026-12-07 14:25 timer_stats
+-r--r--r-- root     root            0 2026-12-07 14:25 timer_list
+-r--r--r-- root     root            0 2026-12-07 14:25 iomem
+-r--r--r-- root     root            0 2026-12-07 14:25 ioports
+-r--r--r-- root     root            0 2026-12-07 14:25 execdomains
+dr-xr-xr-x root     root              2026-12-07 14:25 cpu
+dr-xr-xr-x root     root              2026-12-07 14:25 asound
+dr-xr-xr-x root     root              2026-12-07 14:25 scsi
+-r--r--r-- root     root            0 2026-12-07 14:25 misc
+-r--r--r-- root     root            0 2026-12-07 14:25 fb
+-r--r--r-- root     root            0 2026-12-07 14:25 wakelocks
+dr-xr-xr-x root     root              2026-12-07 14:25 irq
+-r--r--r-- root     root            0 2026-12-07 14:25 cgroups
+dr-xr-xr-x root     root              2026-12-07 14:14 sys
+dr-xr-xr-x root     root              2026-12-07 14:25 bus
+dr-xr-xr-x root     root              2026-12-07 14:25 tty
+dr-xr-xr-x root     root              2026-12-07 14:25 driver
+dr-xr-xr-x root     root              2026-12-07 14:25 fs
+dr-xr-xr-x root     root              2026-12-07 14:25 sysvipc
+lrwxrwxrwx root     root              2026-12-07 14:25 net -> self/net
+lrwxrwxrwx root     root              2026-12-07 14:25 mounts -> self/mounts
+lrwxrwxrwx root     root              2026-12-07 14:14 self -> 125
+dr-xr-xr-x root     root              2026-12-07 14:16 1
+dr-xr-xr-x root     root              2026-12-07 14:16 2
+dr-xr-xr-x root     root              2026-12-07 14:16 3
+dr-xr-xr-x root     root              2026-12-07 14:16 4
+dr-xr-xr-x root     root              2026-12-07 14:16 5
+dr-xr-xr-x root     root              2026-12-07 14:16 6
+dr-xr-xr-x root     root              2026-12-07 14:16 7
+dr-xr-xr-x root     root              2026-12-07 14:16 8
+dr-xr-xr-x root     root              2026-12-07 14:16 9
+dr-xr-xr-x root     root              2026-12-07 14:16 10
+dr-xr-xr-x root     root              2026-12-07 14:16 11
+dr-xr-xr-x root     root              2026-12-07 14:16 12
+dr-xr-xr-x root     root              2026-12-07 14:16 13
+dr-xr-xr-x root     root              2026-12-07 14:16 14
+dr-xr-xr-x root     root              2026-12-07 14:16 15
+dr-xr-xr-x root     root              2026-12-07 14:16 16
+dr-xr-xr-x root     root              2026-12-07 14:16 17
+dr-xr-xr-x root     root              2026-12-07 14:16 18
+dr-xr-xr-x root     root              2026-12-07 14:16 19
+dr-xr-xr-x root     root              2026-12-07 14:16 20
+dr-xr-xr-x root     root              2026-12-07 14:16 21
+dr-xr-xr-x root     root              2026-12-07 14:16 22
+dr-xr-xr-x root     root              2026-12-07 14:16 23
+dr-xr-xr-x root     root              2026-12-07 14:16 24
+dr-xr-xr-x root     root              2026-12-07 14:16 25
+dr-xr-xr-x root     root              2026-12-07 14:16 26
+dr-xr-xr-x root     root              2026-12-07 14:16 27
+dr-xr-xr-x root     root              2026-12-07 14:16 28
+dr-xr-xr-x root     root              2026-12-07 14:16 45
+dr-xr-xr-x root     root              2026-12-07 14:16 46
+dr-xr-xr-x root     root              2026-12-07 14:16 47
+dr-xr-xr-x root     root              2026-12-07 14:16 48
+dr-xr-xr-x root     root              2026-12-07 14:16 49
+dr-xr-xr-x root     root              2026-12-07 14:16 56
+dr-xr-xr-x root     root              2026-12-07 14:16 57
+dr-xr-xr-x root     root              2026-12-07 14:16 58
+dr-xr-xr-x root     root              2026-12-07 14:16 59
+dr-xr-xr-x root     root              2026-12-07 14:16 60
+dr-xr-xr-x root     root              2026-12-07 14:16 61
+dr-xr-xr-x root     root              2026-12-07 14:16 62
+dr-xr-xr-x root     root              2026-12-07 14:16 63
+dr-xr-xr-x root     root              2026-12-07 14:16 64
+dr-xr-xr-x root     root              2026-12-07 14:16 65
+dr-xr-xr-x root     root              2026-12-07 14:16 66
+dr-xr-xr-x root     root              2026-12-07 14:16 67
+dr-xr-xr-x root     root              2026-12-07 14:16 68
+dr-xr-xr-x root     root              2026-12-07 14:16 69
+dr-xr-xr-x root     root              2026-12-07 14:16 70
+dr-xr-xr-x root     root              2026-12-07 14:16 71
+dr-xr-xr-x root     root              2026-12-07 14:16 72
+dr-xr-xr-x root     root              2026-12-07 14:16 73
+dr-xr-xr-x root     root              2026-12-07 14:16 74
+dr-xr-xr-x root     root              2026-12-07 14:16 75
+dr-xr-xr-x root     root              2026-12-07 14:16 76
+dr-xr-xr-x root     root              2026-12-07 14:16 77
+dr-xr-xr-x root     root              2026-12-07 14:16 78
+dr-xr-xr-x root     root              2026-12-07 14:16 79
+dr-xr-xr-x root     root              2026-12-07 14:16 80
+dr-xr-xr-x root     root              2026-12-07 14:16 81
+dr-xr-xr-x root     root              2026-12-07 14:16 82
+dr-xr-xr-x root     root              2026-12-07 14:16 83
+dr-xr-xr-x root     root              2026-12-07 14:16 84
+dr-xr-xr-x root     root              2026-12-07 14:14 85
+dr-xr-xr-x shell    shell             2026-12-07 14:16 86
+dr-xr-xr-x shell    shell             2026-12-07 14:25 124
+dr-xr-xr-x shell    shell             2026-12-07 14:25 125
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /sys/block
+lrwxrwxrwx root     root              2026-12-07 14:25 ram0 -> ../devices/virtual/block/ram0
+lrwxrwxrwx root     root              2026-12-07 14:25 ram1 -> ../devices/virtual/block/ram1
+lrwxrwxrwx root     root              2026-12-07 14:25 ram2 -> ../devices/virtual/block/ram2
+lrwxrwxrwx root     root              2026-12-07 14:25 ram3 -> ../devices/virtual/block/ram3
+lrwxrwxrwx root     root              2026-12-07 14:25 ram4 -> ../devices/virtual/block/ram4
+lrwxrwxrwx root     root              2026-12-07 14:25 ram5 -> ../devices/virtual/block/ram5
+lrwxrwxrwx root     root              2026-12-07 14:25 ram6 -> ../devices/virtual/block/ram6
+lrwxrwxrwx root     root              2026-12-07 14:25 ram7 -> ../devices/virtual/block/ram7
+lrwxrwxrwx root     root              2026-12-07 14:25 loop0 -> ../devices/virtual/block/loop0
+lrwxrwxrwx root     root              2026-12-07 14:25 loop1 -> ../devices/virtual/block/loop1
+lrwxrwxrwx root     root              2026-12-07 14:25 loop2 -> ../devices/virtual/block/loop2
+lrwxrwxrwx root     root              2026-12-07 14:25 loop3 -> ../devices/virtual/block/loop3
+lrwxrwxrwx root     root              2026-12-07 14:25 loop4 -> ../devices/virtual/block/loop4
+lrwxrwxrwx root     root              2026-12-07 14:25 loop5 -> ../devices/virtual/block/loop5
+lrwxrwxrwx root     root              2026-12-07 14:25 loop6 -> ../devices/virtual/block/loop6
+lrwxrwxrwx root     root              2026-12-07 14:25 loop7 -> ../devices/virtual/block/loop7
+lrwxrwxrwx root     root              2026-12-07 14:25 bml0!c -> ../devices/virtual/block/bml0!c
+lrwxrwxrwx root     root              2026-12-07 14:25 bml1 -> ../devices/virtual/block/bml1
+lrwxrwxrwx root     root              2026-12-07 14:25 bml2 -> ../devices/virtual/block/bml2
+lrwxrwxrwx root     root              2026-12-07 14:25 bml3 -> ../devices/virtual/block/bml3
+lrwxrwxrwx root     root              2026-12-07 14:25 bml4 -> ../devices/virtual/block/bml4
+lrwxrwxrwx root     root              2026-12-07 14:25 bml5 -> ../devices/virtual/block/bml5
+lrwxrwxrwx root     root              2026-12-07 14:25 bml6 -> ../devices/virtual/block/bml6
+lrwxrwxrwx root     root              2026-12-07 14:25 bml7 -> ../devices/virtual/block/bml7
+lrwxrwxrwx root     root              2026-12-07 14:25 bml8 -> ../devices/virtual/block/bml8
+lrwxrwxrwx root     root              2026-12-07 14:25 bml9 -> ../devices/virtual/block/bml9
+lrwxrwxrwx root     root              2026-12-07 14:25 bml10 -> ../devices/virtual/block/bml10
+lrwxrwxrwx root     root              2026-12-07 14:25 bml11 -> ../devices/virtual/block/bml11
+lrwxrwxrwx root     root              2026-12-07 14:25 bml12 -> ../devices/virtual/block/bml12
+lrwxrwxrwx root     root              2026-12-07 14:25 bml13 -> ../devices/virtual/block/bml13
+lrwxrwxrwx root     root              2026-12-07 14:25 bml14 -> ../devices/virtual/block/bml14
+lrwxrwxrwx root     root              2026-12-07 14:25 bml15 -> ../devices/virtual/block/bml15
+lrwxrwxrwx root     root              2026-12-07 14:25 stl1 -> ../devices/virtual/block/stl1
+lrwxrwxrwx root     root              2026-12-07 14:25 stl2 -> ../devices/virtual/block/stl2
+lrwxrwxrwx root     root              2026-12-07 14:25 stl3 -> ../devices/virtual/block/stl3
+lrwxrwxrwx root     root              2026-12-07 14:25 stl4 -> ../devices/virtual/block/stl4
+lrwxrwxrwx root     root              2026-12-07 14:25 stl5 -> ../devices/virtual/block/stl5
+lrwxrwxrwx root     root              2026-12-07 14:25 stl6 -> ../devices/virtual/block/stl6
+lrwxrwxrwx root     root              2026-12-07 14:25 stl7 -> ../devices/virtual/block/stl7
+lrwxrwxrwx root     root              2026-12-07 14:25 stl8 -> ../devices/virtual/block/stl8
+lrwxrwxrwx root     root              2026-12-07 14:25 stl9 -> ../devices/virtual/block/stl9
+lrwxrwxrwx root     root              2026-12-07 14:25 stl10 -> ../devices/virtual/block/stl10
+lrwxrwxrwx root     root              2026-12-07 14:25 stl11 -> ../devices/virtual/block/stl11
+lrwxrwxrwx root     root              2026-12-07 14:25 stl12 -> ../devices/virtual/block/stl12
+lrwxrwxrwx root     root              2026-12-07 14:25 stl13 -> ../devices/virtual/block/stl13
+lrwxrwxrwx root     root              2026-12-07 14:25 stl14 -> ../devices/virtual/block/stl14
+lrwxrwxrwx root     root              2026-12-07 14:25 stl15 -> ../devices/virtual/block/stl15
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/partitions
+
+major minor  #blocks  name
+
+ 137        0     513024 bml0/c
+ 137        1       1536 bml1
+ 137        2        512 bml2
+ 137        3        768 bml3
+ 137        4      25600 bml4
+ 137        5       9216 bml5
+ 137        6       5120 bml6
+ 137        7       2048 bml7
+ 137        8       8192 bml8
+ 137        9       8192 bml9
+ 137       10        768 bml10
+ 137       11       6144 bml11
+ 137       12     222464 bml12
+ 137       13     186624 bml13
+ 137       14      29696 bml14
+ 137       15       6144 bml15
+ 138       12     214784 stl12
+ 138       14      25856 stl14
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /etc
+-rw-r--r-- root     root          497 1970-01-01 00:00 recovery.fstab
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /etc/recovery.fstab
+[device]
+# mount point   fstype          device                  format option   mount option
+/system         rfs             /dev/stl12              default         default
+/cache          rfs             /dev/stl14              rfs16           default
+/sdcard         vfat            /dev/block/mmcblk0p1    default         default
+/data           rfs             /dev/stl13              rfs16           default
+
+
+[format]
+#index          option
+rfs16   "/sbin/fat.format -F 16 -s 8 -S 512"
+rfs32   "/sbin/fat.format -F 32 -s 4 -S 4096"
+
+[mount]
+#index          flags                                   options
+rfs_opt1        nosuid,noatime,nodev,nodiratime         "check=no"
+rfs_opt2        ro,nosuid,nodev                         "check=no"

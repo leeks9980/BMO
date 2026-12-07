@@ -1,0 +1,196 @@
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe root
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe wait-for-device
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell id
+uid=2000(shell) gid=2000(shell) groups=1003(graphics),1004(input),1007(log),1009(mount),1011(adb),1015(sdcard_rw),3001(net_bt_admin),3002(net_bt),3003(inet)
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell uname -a
+uname: permission denied
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/version
+Linux version 2.6.35.7-perf (m240s@byunssi) (gcc version 4.4.3 (GCC) ) #1 PREEMPT Mon Jul 18 11:16:37 KST 2011
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/sys/kernel/osrelease
+2.6.35.7-perf
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /proc/sys/kernel/randomize_va_space
+1
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /system/bin
+-rwxr-xr-x root     shell       31196 2011-07-18 20:26 netd
+lrwxr-xr-x root     shell             2011-07-18 11:26 ps -> toolbox
+-rwxr-xr-x root     shell         191 2011-07-18 11:26 pm
+-rwxr-xr-x root     shell       30520 2011-07-18 20:26 drexe
+-rwxr-xr-x root     shell       14028 2011-07-18 11:26 logcat
+-rwxr-xr-x root     shell       10168 2011-07-18 11:26 brcm_patchram_plus
+-rwxr-xr-x root     shell       23276 2011-07-18 11:26 hciattach
+-rwxr-xr-x root     shell        9788 2011-07-18 11:26 dexopt
+-rwxr-xr-x root     shell        5664 2011-07-18 20:26 app_process
+-rwxr-xr-x root     shell       61964 2011-07-18 11:26 netmgrd
+-rwxr-xr-x root     shell       10076 2011-07-18 11:26 test_diag
+-rwxr-xr-x root     shell        9864 2011-07-18 11:26 drm_android_siso_test
+-rwxr-xr-x root     shell       18092 2011-07-18 11:26 mm-jpeg-enc-test
+lrwxr-xr-x root     shell             2011-07-18 11:26 uptime -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 20:26 getprop -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 dmesg -> toolbox
+-rwxr-xr-x root     shell        5512 2011-07-18 11:26 nl_listener
+lrwxr-xr-x root     shell             2011-07-18 11:26 dumpmesg -> dumpstate
+-rwxr-xr-x root     shell       67648 2011-07-18 11:26 ast-mm-vdec-omx-test7k
+-rwxr-xr-x root     shell       18136 2011-07-18 11:26 mm-adec-omxaac-test
+-rwxr-xr-x root     shell       75656 2011-07-18 20:26 memsicd
+-rwxr-xr-x root     shell       10084 2011-07-18 11:26 rmt_storage
+-rwxr-xr-x root     shell      100908 2011-07-18 11:26 iptables
+lrwxr-xr-x root     shell             2011-07-18 11:26 ioctl -> toolbox
+-rwxr-xr-x root     shell       32592 2011-07-18 11:26 omx_tests
+lrwxr-xr-x root     shell             2011-07-18 11:26 lsof -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 rmmod -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 insmod -> toolbox
+-rwxr-xr-x root     shell       22236 2011-07-18 11:26 mm-jpeg-dec-test
+-rwxr-xr-x root     shell       30312 2011-07-18 11:26 mm-adec-omxmp3-test
+-rwxr-xr-x root     shell        5380 2011-07-18 11:26 mmc31xx_test
+lrwxr-xr-x root     shell             2011-07-18 11:26 reboot -> toolbox
+-rwxr-xr-x root     shell        5704 2011-07-18 20:26 rild
+-rwxr-xr-x root     shell         201 2011-07-18 11:26 input
+lrwxr-xr-x root     shell             2011-07-18 11:26 kill -> toolbox
+-rwxr-xr-x root     shell        5284 2011-07-18 11:26 bluetoothd
+lrwxr-xr-x root     shell             2011-07-18 20:26 setprop -> toolbox
+-rwxr-xr-x root     shell      312780 2011-07-18 20:26 wpa_supplicant
+lrwxr-xr-x root     shell             2011-07-18 11:26 sync -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 iftop -> toolbox
+-rwxr-xr-x root     shell        5532 2011-07-18 11:26 PktRspTest
+-rwxr-xr-x root     shell        5576 2011-07-18 11:26 mm-adspsvc-test
+-rwxr-xr-x root     shell       10336 2011-07-18 20:26 samsungani
+-rwxr-xr-x root     shell       14088 2011-07-18 11:26 mm-aenc-omxqcelp13-test
+-rwxr-xr-x root     shell        5396 2011-07-18 11:26 mm-audio-alsa-test
+-rwxr-xr-x root     shell       42392 2011-07-18 11:26 sdptool
+-rwxr-xr-x root     shell       18316 2011-07-18 20:26 installd
+-rwxr-xr-x root     shell      112940 2011-07-18 11:26 dnsmasq
+-rwxr-xr-x root     shell       10052 2011-07-18 20:26 keystore
+-rwxr-xr-x root     shell        5380 2011-07-18 11:26 ecs_ctrl_test
+-rwxr-xr-x root     shell       22280 2011-07-18 11:26 mm-adec-omxevrc-hw-test
+-rwxr-xr-x root     shell        5420 2011-07-18 11:26 system_server
+lrwxr-xr-x root     shell             2011-07-18 11:26 nandread -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 route -> toolbox
+-rwxr-xr-x root     shell         205 2011-07-18 11:26 monkey
+-rwxr-sr-x root     net_raw     26712 2011-07-18 11:26 ping
+-rwxr-s--- root     inet         5652 2011-07-18 11:26 netcfg
+lrwxr-xr-x root     shell             2011-07-18 11:26 date -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 20:26 ls -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 schedtop -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 watchprops -> toolbox
+-rwxr-xr-x root     shell       10644 2011-07-18 11:26 mm-qcamera-testsuite-client
+-rwxr-xr-x root     shell      135452 2011-07-18 11:26 pppd
+lrwxr-xr-x root     shell             2011-07-18 11:26 df -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 netstat -> toolbox
+-rwxr-xr-x root     shell       18684 2011-07-18 11:26 pand
+-rwxr-xr-x root     shell       22216 2011-07-18 11:26 mm-adec-omxamr-test
+-rwxr-xr-x root     shell       72092 2011-07-18 20:26 tc
+lrwxr-xr-x root     shell             2011-07-18 11:26 notify -> toolbox
+-rwxr-xr-x root     shell      202936 2011-07-18 20:26 npsmobex
+-rwxr-xr-x root     shell        5544 2011-07-18 11:26 vdc
+lrwxr-xr-x root     shell             2011-07-18 11:26 ionice -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 chown -> toolbox
+-rwxr-xr-x root     shell        5544 2011-07-18 11:26 ndc
+-rwxr-xr-x root     shell      116172 2011-07-18 11:26 wlandutservice
+lrwxr-xr-x root     shell             2011-07-18 11:26 vmstat -> toolbox
+-rwxr-xr-x root     shell        5540 2011-07-18 11:26 dvz
+-rwxr-xr-x root     shell        5628 2011-07-18 11:26 mfgloader
+-rwxr-xr-x root     shell       22312 2011-07-18 11:26 mm-adec-omxvam-test
+-rwxr-xr-x root     shell       18104 2011-07-18 11:26 port-bridge
+-rwxr-xr-x root     shell       53964 2011-07-18 11:26 mm-qcamera-test
+lrwxr-xr-x root     shell             2011-07-18 11:26 smd -> toolbox
+-rwxr-xr-x root     shell       48716 2011-07-18 20:26 dhcpcd
+-rwxr-xr-x root     shell        5832 2011-07-18 11:26 diag_mdlog
+lrwxr-xr-x root     shell             2011-07-18 11:26 lsmod -> toolbox
+-rwxr-xr-x root     shell       22200 2011-07-18 11:26 mm-adec-omxadpcm-test
+lrwxr-xr-x root     shell             2011-07-18 11:26 wipe -> toolbox
+-rwxr-xr-x root     shell     1964526 2011-07-18 11:26 btld
+lrwxr-xr-x root     shell             2011-07-18 11:26 cat -> toolbox
+-rwxr-xr-x root     shell        5512 2011-07-18 11:26 dalvikvm
+-rwxr-xr-x root     shell       17673 2011-07-18 11:26 BCM4329B1_002.002.023.0589.0000_SS_SEMCO_B23L_38_4MHz.hcd
+lrwxr-xr-x root     shell             2011-07-18 11:26 dd -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 cmp -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 stop -> toolbox
+-rwxr-xr-x root     shell        5512 2011-07-18 11:26 usbhub_init
+-rwxr-xr-x root     shell        9752 2011-07-18 11:26 qrngd
+lrwxr-xr-x root     shell             2011-07-18 11:26 hd -> toolbox
+-rwxr-xr-x root     shell        5388 2011-07-18 20:26 dmbserver
+-rwxr-xr-x root     shell         192 2011-07-18 11:26 svc
+-rwsr-s--- root     shell       63916 2011-07-18 11:26 run-as
+-rwxr-xr-x root     shell        9736 2011-07-18 11:26 sdcard
+lrwxr-xr-x root     shell             2011-07-18 11:26 getevent -> toolbox
+-rwxr-xr-x root     shell       18104 2011-07-18 20:26 debuggerd
+-rwxr-xr-x root     shell       23136 2011-07-18 11:26 bootanimation
+lrwxr-xr-x root     shell             2011-07-18 11:26 rmdir -> toolbox
+-rwxr-xr-x root     shell       49848 2011-07-18 11:26 applypatch
+-rwxr-xr-x root     shell       22360 2011-07-18 11:26 mm-vdec-omx-test
+-rwxr-xr-x root     shell       22280 2011-07-18 11:26 mm-adec-omxQcelpHw-test
+lrwxr-xr-x root     shell             2011-07-18 11:26 renice -> toolbox
+-rwxr-xr-x root     shell         191 2011-07-18 11:26 am
+-rwxr-xr-x root     shell       82848 2011-07-18 20:26 sh
+lrwxr-xr-x root     shell             2011-07-18 11:26 id -> toolbox
+-rwxr-xr-x root     shell       10112 2011-07-18 11:26 mm-abl-test
+-rwxr-xr-x root     shell        5500 2011-07-18 20:26 mediaserver
+lrwxr-xr-x root     shell             2011-07-18 11:26 newfs_msdos -> toolbox
+-rwxr-xr-x root     shell       81552 2011-07-18 20:26 toolbox
+-rwxr-xr-x root     shell      146652 2011-07-18 11:26 racoon
+lrwxr-xr-x root     shell             2011-07-18 11:26 chmod -> toolbox
+-rwxr-xr-x root     shell       55404 2011-07-18 11:26 mm-venc-omx-test
+lrwxr-xr-x root     shell             2011-07-18 11:26 sleep -> toolbox
+-rwxr-xr-x root     shell        9852 2011-07-18 11:26 service
+-rwxr-xr-x root     shell       22280 2011-07-18 11:26 mm-adec-omxamrwb-test
+-rwxr-xr-x root     shell       28732 2011-07-18 11:26 qmuxd
+-rwxr-xr-x root     shell        5448 2011-07-18 11:26 surfaceflinger
+-rwxr-xr-x root     shell        5380 2011-07-18 11:26 mxc62xx_test
+-rwxr-xr-x root     shell        5492 2011-07-18 11:26 mm-audio-mvs-test
+-rwxr-xr-x root     shell       34552 2011-07-18 11:26 dumpstate
+-rwxr-xr-x root     shell       60028 2011-07-18 20:26 vold
+-rwxr-xr-x root     shell       22248 2011-07-18 11:26 mm-adec-omxwma-test
+-rwxr-xr-x root     shell       34716 2011-07-18 11:26 ip
+-rwxr-xr-x root     shell         194 2011-07-18 11:26 ime
+lrwxr-xr-x root     shell             2011-07-18 11:26 mkdir -> toolbox
+-rwxr-xr-x root     shell        5380 2011-07-18 11:26 schedtest
+lrwxr-xr-x root     shell             2011-07-18 11:26 mv -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 rm -> toolbox
+-rwxr-xr-x root     shell        5556 2011-07-18 11:26 qrngtest
+lrwxr-xr-x root     shell             2011-07-18 11:26 top -> toolbox
+-rwxr-xr-x root     shell       26740 2011-07-18 11:26 fsck_msdos
+lrwxr-xr-x root     shell             2011-07-18 11:26 umount -> toolbox
+-rwxr-xr-x root     shell       39404 2011-07-18 20:26 linker
+-rwxr-xr-x root     shell       14088 2011-07-18 11:26 mm-aenc-omxevrc-test
+-rwxr-xr-x root     shell       18552 2011-07-18 11:26 cnd
+lrwxr-xr-x root     shell             2011-07-18 11:26 ifconfig -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 log -> toolbox
+-rwxr-xr-x root     shell        9804 2011-07-18 11:26 dumpsys
+lrwxr-xr-x root     shell             2011-07-18 11:26 ln -> toolbox
+-rwxr-xr-x root     shell       46936 2011-07-18 20:26 gpsd
+-rwxr-xr-x root     shell       80604 2011-07-18 11:26 mm-audio-native-test
+-rwxr-xr-x root     shell      113624 2011-07-18 20:26 dbus-daemon
+-rwxr-xr-x root     shell        5592 2011-07-18 11:26 gzip
+-rwxr-xr-x root     shell        5640 2011-07-18 11:26 diag_klog
+-rwxr-xr-x root     shell       52360 2011-07-18 11:26 ds_fmc_appd
+lrwxr-xr-x root     shell             2011-07-18 11:26 setconsole -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 sendevent -> toolbox
+-rwxr-xr-x root     shell        9640 2011-07-18 11:26 drm_sqlite3_test
+-rwxr-xr-x root     shell         199 2011-07-18 11:26 bmgr
+-rwxr-xr-x root     shell       18152 2011-07-18 11:26 mm-aenc-omxaac-test
+-rwxr-xr-x root     shell        5560 2011-07-18 11:26 ecs_data_test
+-rwxr-xr-x root     shell        5428 2011-07-18 11:26 usbhub
+-rwxr-xr-x root     shell       13896 2011-07-18 11:26 mm-aenc-omxamr-test
+-rwxr-xr-x root     shell       10192 2011-07-18 20:26 playsound
+-rwxr-xr-x root     shell       18300 2011-07-18 11:26 mtpd
+lrwxr-xr-x root     shell             2011-07-18 11:26 mount -> toolbox
+lrwxr-xr-x root     shell             2011-07-18 11:26 printenv -> toolbox
+-rwxr-xr-x root     shell        9896 2011-07-18 20:26 servicemanager
+-rwxr-xr-x root     shell        9752 2011-07-18 11:26 logwrapper
+lrwxr-xr-x root     shell             2011-07-18 11:26 start -> toolbox
+-rwxr-xr-x root     shell        5544 2011-07-18 11:26 bugreport
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /system/xbin
+-rwxr-xr-x root     shell       60264 2011-07-18 11:26 dexdump
+-rwxr-xr-x root     shell      222476 2011-07-18 11:26 fsua
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /dev/stl12
+brwxrwx--- root     root     138,  12 2026-12-07 22:06 stl12
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell ls -l /default.prop
+-rw-r--r-- root     root          118 1970-01-01 09:00 default.prop
+PS C:\Users\<USER>\Downloads\platform-tools_r28.0.3-windows\platform-tools> .\adb.exe shell cat /default.prop
+#
+# ADDITIONAL_DEFAULT_PROPERTIES
+#
+ro.secure=1
+ro.allow.mock.location=0
+ro.debuggable=0
+persist.service.adb.enable=1
