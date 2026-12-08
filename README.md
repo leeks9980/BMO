@@ -8,18 +8,24 @@
 
 *480 × 320 가로 화면 설계 예시. 수치는 가상 데이터이며 최종 디자인은 변경될 수 있다.*
 
-## 개발 현황 — 2026-12-08 (DHCP 통합 체크포인트)
+## 개발 현황 — 2026-12-08 (V11 부팅 후보)
 
-- ARMv6 framebuffer, 터치 스크롤, Recovery 환경 실행 확인.
-- UF18 boot/recovery 분해 및 BMO Ramdisk 초안 제작. 현재 실기기는 TG18, 커널/모듈 호환성 및 실제 복구는 미검증.
-- GCC 13.2.0 / uClibc-ng 1.0.43 / Linux headers 2.6.32.71 전용 컴파일러 구축 및 실기기 기본 런타임 성공.
-- Mbed TLS 3.6.8 정적 빌드, RSA-2048/SHA-256 OTA 서명 검증 및 변조 차단 실기기 성공.
-- Android Wi-Fi 및 IP 직접 전달 환경에서 TLS 1.3 / GitHub API HTTP 200 성공. 안전한 초기 난수 및 독립 DNS는 미해결.
-- 네이티브 DNS 파일 생성 실기기 성공, DHCP Hook 모의 테스트 성공, Ramdisk 및 init.rc 등록 완료. 자동 시작 및 실제 DHCP 연동은 미검증.
-- 개발 Ramdisk 디스크 사용량 7.6 MiB, BMO 하위 320 KiB. 부팅 이미지 재조립 및 실제 설치 미수행.
-- 다운로드 모드 USB Code 10, root 및 전체 NAND 백업, 실제 AI 데이터 연결과 독립 Wi-Fi는 미해결.
+**현재 상태: V10 소프트웨어 통합 및 실기기 UI 검증 완료, V11 부팅 후보 생성 완료. 실제 독립 부팅 및 설치는 미완료.**
 
-**상세 기록:** [2026-12-08 펌웨어·런타임·OTA·HTTPS·DHCP 실험](docs/development-2026-12-08.md)
+| 단계 | 결과 |
+|---|---|
+| V1–V6 기반 런타임·Wi-Fi·IPC·UI | 구현 범위 소프트웨어 검증 |
+| V7 전원·설정 | 53/53 그룹 |
+| V8 기록 저장 | 64/64 그룹 |
+| V9 Codex 내부 연동 | 67/67 그룹 |
+| V10 OTA | 21/21 최종 그룹, PC/ARM 각 24/24 기능 테스트 |
+| V10 실기기 UI | 13/13 (Recovery, 내부 서비스 미실행) |
+| V11 UF18 부팅 후보 | 5/5 빌드 검사, 설치 금지 |
+| V12 로컬 PC Agent | 미완료 |
+
+V11 이미지 8,396,800 B는 8 MiB 기준 8,192 B 초과한다. 7.5 MiB 이하 최적화, 다운로드 모드 USB 복구, 정확한 파티션 매핑이 다음 작업이다. TG18 Recovery 원본 확보에 성공했지만 일반 Boot 백업은 권한 부족으로 실패했다. TG18/UF18 커널은 서로 다르다.
+
+**상세 기록:** [V6–V11 통합 개발 및 실기기 검증](docs/development-v6-v11-2026-12-08.md) · [이전 런타임·HTTPS·DHCP 실험](docs/development-2026-12-08.md)
 
 ### 기존 실험 자료
 
@@ -73,7 +79,6 @@ flowchart TD
     PC["PC — Codex / resource collector"] --> AG["Host Agent"]
     AG --> N["Wi-Fi / Internet"]
     CL["Cloud — supported APIs / update server"] --> N
-    SR["Remote Linux server"] --> N
     N --> B["BMO — standalone device"]
     B --> C["Local cache / Dashboard / Settings"]
     USB["USB — development / emergency recovery"] -.-> B
@@ -85,14 +90,14 @@ PC는 필수 게이트웨이가 아니다. PC에서 실행 중인 작업을 관�
 
 | 영역 | 목표 기능 |
 |---|---|
-| 시스템 | 자동 부팅, 서비스 시작·종료·재시작, watchdog, 로그, 설정 영속화, NTP, 파일 관리, 안전 모드, 초기화, 인증된 원격 터미널 |
+| 시스템 | 자동 부팅, 서비스 시작·종료·재시작, watchdog, 로그, 설정 영속화, NTP, 파일 관리, 안전 모드, 초기화, 로컬 진단 |
 | Wi-Fi | AP 검색, SSID 선택, 가상 키보드, WPA/WPA2 목표, 자동 연결·재연결, DHCP/고정 IP, 신호 강도 및 IP 표시 |
-| 통신 | PC 자동 탐색, 다중 PC·서버 연결, 인증된 데이터 수신, 오프라인 캐시, USB 비상 통신 |
+| 통신 | PC 자동 탐색, 로컬 PC 연결, 인증된 데이터 수신, 오프라인 캐시, USB 비상 통신 |
 | UI | 홈, 기기 목록, 시스템, 설정, Wi-Fi, 업데이트, 복구 화면; 터치 스크롤, 버튼, 팝업, 한글·영문 표시, 테마 |
 | AI | Codex 5시간/주간 잔여량 및 초기화 시간, 작업·프로젝트·진행/대기/완료/오류 상태, 확인 가능한 ChatGPT 사용량 및 작업 상태 |
-| 모니터링 | PC CPU/GPU/RAM, 원격 서버 자원, 마지막 갱신 시간, 작업 완료 알림, 사용량 그래프, 작업 기록 |
+| 모니터링 | PC CPU/GPU/RAM, 마지막 갱신 시간, 작업 완료 알림, 사용량 그래프, 작업 기록 |
 | 전원 | 배터리 잔량·충전·온도, 밝기, 절전, 상시 표시, 터치 깨우기, 물리 버튼, 저전력·과열 보호, 정상 종료·재부팅 |
-| 확장 후보 | 웹 관리 페이지, 인증된 원격 명령, Bluetooth, 음성, 카메라, 캐릭터 애니메이션 |
+| 확장 후보 | 웹 관리 페이지, Bluetooth, 음성, 카메라, 캐릭터 애니메이션 |
 
 AI 서비스의 데이터 접근 가능 범위는 별도 검증한다. 미지원 데이터는 추정하지 않고 UNKNOWN 또는 미연결 상태로 표시한다. BCM4329 드라이버의 독립 실행과 최신 TLS 라이브러리 호환성도 검증 대상이다. 오래된 커널의 보안 제약을 고려하여 인터넷에 관리 포트를 직접 공개하지 않는다.
 
@@ -127,7 +132,7 @@ BMO/
 ├── services/       # network, updater, watchdog, storage, system
 ├── applications/   # dashboard, settings, monitor
 ├── assets/         # fonts, icons, themes
-├── host_agent/     # codex, chatgpt, pc_monitor, server_monitor
+├── host_agent/     # codex, chatgpt, pc_monitor
 ├── config/
 ├── tools/
 ├── tests/
@@ -139,32 +144,23 @@ BMO/
 
 ## 구현 로드맵
 
-- [x] ADB 연결 및 하드웨어·커널·파티션 분석
-- [x] framebuffer 읽기·쓰기 및 색상 검증
-- [x] ARMv6 크로스 컴파일 및 독립 실행
-- [x] USB 실시간 테스트 데이터 갱신
-- [x] 가로 화면 및 터치 스크롤 프로토타입
-- [x] Recovery 환경에서 Framework 없는 실행
-- [x] SHW-M240S용 UF18 복구 이미지 확보
-- [x] UF18 boot/recovery 구조 분석 및 Ramdisk 추출
-- [ ] TG18/UF18 호환성 확인
-- [x] uClibc-ng ARMv6 런타임 실기기 검증
-- [x] Mbed TLS 및 RSA 서명 검증 실기기 시험
-- [x] TLS 1.3 GitHub API 실기기 시험 (Android Wi-Fi / IP 직접 전달)
-- [x] 네이티브 DNS 생성 및 DHCP Hook 모의 시험 / Ramdisk 통합
-- [ ] DHCP 실제 이벤트, 인증 완료 감지, 독립 DNS 및 안전한 난수/시간 초기화
-- [ ] BMO Init, 서비스 관리자, 최소 Linux 환경 제작
-- [ ] Wi-Fi 독립 구동 및 네트워크 인증
-- [ ] UI, 시스템 설정 및 전원 관리 구현
-- [ ] OTA·USB 업데이트 및 롤백 구현
-- [ ] 다운로드 모드 USB 연결 문제 해결 및 복구 경로 검증
-- [ ] 기존 TG18 전체 파티션 백업 방법 확보
-- [ ] BMO 전용 부팅 이미지 제작 및 안전한 설치
-- [ ] 실제 AI 데이터 연동 및 통합 테스트
-- [ ] 소스와 결과물 백업, WSL Ubuntu / usbipd-win / VirtualBox 임시 개발 환경 정리
+- [x] ADB, ARMv6 런타임, framebuffer, 터치 및 한글 UI
+- [x] Wi-Fi/IPC/전원/기기 정보 소프트웨어 검증
+- [x] 사용 기록 및 Codex 내부 데이터 처리
+- [x] 공식 Codex App Server 실제 PC 조회
+- [x] OTA 서명·설치·롤백 PC/ARM 검증
+- [x] V10 Recovery 실기기 UI
+- [x] V11 UF18 후보 생성 및 원본 커널 보존 검사
+- [x] TG18 Recovery 백업 및 커널 비교
+- [ ] V11 후보 용량 최적화 및 정확한 Boot 파티션 매핑
+- [ ] 다운로드 모드 USB 및 순정 복구 경로 검증
+- [ ] 실제 독립 부팅, RFS, 전원 및 네트워크 검증
+- [ ] 구형 커널 호환 OTA 슬롯 실행 및 실시간 HTTPS 검증
+- [ ] 독립 Codex 조회 및 로컬 PC Agent 실제 통신
+- [ ] 성능·장기 안정성·소스 백업
 
 ## 안전 및 배포
 
 국내판 SHW-M240S 전용이다. 해외 GT-S5830 펌웨어와 호환된다고 가정하지 않는다. UF18 확보는 실제 복구 성공을 의미하지 않는다. 검증된 복구 전송 경로와 백업을 확보하기 전에는 NAND 또는 부트로더에 쓰지 않는다. 충전 및 배터리 보호 기능을 유지한다.
 
-순정 펌웨어, 독점 드라이버 바이너리, 기기 식별정보, 인증 토큰, Wi-Fi 비밀번호는 공개 저장소에 추가하지 않는다. 실제 개발 소스와 기기 바이너리는 현재 사용자 PC에 보관되어 있으며 이 문서는 설계 명세다.
+순정 펌웨어, 독점 드라이버 바이너리, 기기 식별정보, 인증 토큰, Wi-Fi 비밀번호는 공개 저장소에 추가하지 않는다. 실제 개발 소스와 기기 바이너리는 현재 사용자 PC에 보관되어 있으며 이 저장소의 문서는 설계 및 검증 기록이며, 로컬 전체 소스가 동기화됐다는 뜻은 아니다.
